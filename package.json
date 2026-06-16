@@ -1,0 +1,11 @@
+{
+  "name": "protctus-deployment-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm install --prefix \"Landing page\" && npm run build --prefix \"Landing page\" && mkdir -p \"Landing page/dist/public/about\" && cp -r about/* \"Landing page/dist/public/about/\" && mkdir -p \"Landing page/dist/public/terms\" && cp about/terms.html \"Landing page/dist/public/terms/index.html\" && mkdir -p \"Landing page/dist/public/privacy\" && cp about/privacy.html \"Landing page/dist/public/privacy/index.html\" && mkdir -p \"Landing page/dist/public/refund\" && cp about/refund.html \"Landing page/dist/public/refund/index.html\""
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}

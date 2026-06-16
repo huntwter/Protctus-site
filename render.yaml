@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: protctus-backend
+    runtime: node
+    plan: free
+    rootDir: Landing page
+    buildCommand: npm install && npm run build:backend
+    startCommand: npm run start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false

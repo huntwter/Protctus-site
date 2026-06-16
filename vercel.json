@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "outputDirectory": "Landing page/dist/public",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://protctus-site-back.onrender.com/api/:path*"
+    },
+    {
+      "source": "/about/:path*",
+      "destination": "/about/:path*"
+    },
+    {
+      "source": "/about",
+      "destination": "/about/index.html"
+    }
+  ]
+}

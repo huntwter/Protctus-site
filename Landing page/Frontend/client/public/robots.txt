@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://protctus.com
+Sitemap: https://protctus.com/sitemap.xml
